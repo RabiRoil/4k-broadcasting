@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.vite/
+apps/host/src-tauri/gen/
+artifacts/
+*.tsbuildinfo
+.env
+.DS_Store
+*.log

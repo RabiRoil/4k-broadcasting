@@ -1,0 +1,32 @@
+{
+  "name": "4k-broadcasting",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Free peer-to-peer low-latency gameplay streaming prototype.",
+  "author": "Rabi Roil",
+  "license": "MIT",
+  "homepage": "https://github.com/RabiRoil/4k-broadcasting#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RabiRoil/4k-broadcasting.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RabiRoil/4k-broadcasting/issues"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:signal": "npm run dev -w apps/signal",
+    "dev:viewer": "npm run dev -w apps/viewer",
+    "dev:host": "npm run dev -w apps/host",
+    "dev:host:native": "npm run dev:native -w apps/host",
+    "share": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start-share.ps1",
+    "share:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/stop-share.ps1",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
